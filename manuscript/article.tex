@@ -66,6 +66,8 @@ The amount of information needed to revisit a published conclusion depends on th
 
 The long update in skin illustrates why a count of gene requests alone gives an incomplete picture of computational cost. A single uncertain sample total can require reads across the genome, and the time taken to retrieve them depends on how the reader groups intervals. Megadepth, WiggleTools, bwtool, mosdepth and pyBedGraph support related calculation or retrieval tasks \cite{33693500,24363377,24489365,29096012,32044918}. We used native Bigtools sums \cite{38837370} and a run-based alternative as direct controls. Comparisons with other implementations, cloud storage and distributed execution remain open.
 
+The geometry of an update can be prepared with interval operations of the kind supported by Bioframe \cite{38402507} or indexed range retrieval \cite{23894185}. A separate issue is which features an annotation defines \cite{25765860,27532059}. The stopping rule assumes the intervals and coverage are already specified. It cannot certify the effect of remapping reads.
+
 Agreement with full integration establishes the accuracy of the tested decisions at a fixed threshold. The five panels span three human studies, however, and the skin panels share a protocol, so many changes are correlated. The ENCODE measurement pipeline differs from recount3, although other analyses in this series use the same heart donors \cite{MSR,MSM}. The frequency of reversals in a future release and the speed of retrieval on another platform remain uncertain.
 \clearpage
 \mainhead{Methods}

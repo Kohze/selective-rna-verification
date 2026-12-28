@@ -2,7 +2,7 @@
 
 Robin Gounder (Vaionex Corporation) and Samuel Schmidt (Vaionex Corporation and Cornell University)
 
-**[Read the paper (PDF)](Verifying%20reversals%20in%20RNA%20measurements%20without%20rebuilding%20the%20expression%20table.pdf)** · [Editable manuscript](manuscript/article.tex) · [Build instructions](manuscript/README.md) · [Immutable release](https://github.com/Kohze/selective-rna-verification/releases/tag/preprint-v1)
+**[Read the paper (PDF)](Verifying%20reversals%20in%20RNA%20measurements%20without%20rebuilding%20the%20expression%20table.pdf)** · [Zenodo](https://doi.org/10.5281/zenodo.25732213) · [Editable manuscript](manuscript/article.tex) · [Build instructions](manuscript/README.md) · [Immutable release](https://github.com/Kohze/selective-rna-verification/releases/tag/preprint-v1.1)
 
 ## Abstract
 
