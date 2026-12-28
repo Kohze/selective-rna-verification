@@ -1,0 +1,2 @@
+Verifying reversals in RNA measurements without rebuilding the expression table
+Selective verification after reannotation

@@ -1,0 +1,59 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=26mm,top=24mm,bottom=25mm,headheight=14pt,headsep=11pt,footskip=24pt]{geometry}
+\usepackage{anyfontsize}
+\usepackage{fontspec,graphicx,booktabs,amsmath,amssymb,placeins,needspace,fancyhdr,titlesec,tabularx,xcolor,enumitem}
+\IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{\setmainfont{TeX Gyre Termes}}
+\IfFontExistsTF{Arial}{\setsansfont{Arial}}{\setsansfont{TeX Gyre Heros}}
+\usepackage[hidelinks,pdfdisplaydoctitle=true,pdflang={en-GB}]{hyperref}
+\urlstyle{same}
+\definecolor{ink}{HTML}{142E40}
+\definecolor{muted}{HTML}{41596A}
+\definecolor{teal}{HTML}{00786C}
+\newcommand{\papertitle}{Verifying reversals in RNA measurements without rebuilding the expression table}
+\newcommand{\byline}{Robin Gounder\textsuperscript{1}\qquad Samuel Schmidt\textsuperscript{1,2}}
+\newcommand{\affiliation}{\textsuperscript{1}Vaionex Corporation\qquad\textsuperscript{2}Cornell University}
+\newcommand{\frontmatter}[1]{%
+\title{\normalfont\fontsize{20}{23}\selectfont\papertitle}
+\author{\byline\\[4pt]\small\affiliation\\[-1pt]
+\small Correspondence to \href{mailto:robin@vaionex.com}{robin@vaionex.com}}
+\date{\normalsize #1\enspace\textperiodcentered\enspace December 2026}
+\begingroup\setlength{\parskip}{0pt}\maketitle\vspace{-1.8\baselineskip}\endgroup}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{2em}
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{4.2pt}
+\renewcommand{\topfraction}{.93}
+\renewcommand{\bottomfraction}{.86}
+\renewcommand{\textfraction}{.06}
+\renewcommand{\floatpagefraction}{.64}
+\raggedbottom
+\widowpenalty=10000
+\clubpenalty=10000
+\titleformat{\section}{\color{ink}\bfseries\fontsize{16}{18}\selectfont}{}{0pt}{}
+\titleformat{\subsection}{\color{ink}\bfseries\fontsize{13}{15}\selectfont}{}{0pt}{}
+\titleformat{\subsubsection}{\bfseries\normalsize}{}{0pt}{}
+\titlespacing*{\section}{0pt}{12pt plus 2pt minus 2pt}{3pt}
+\titlespacing*{\subsection}{0pt}{9pt plus 1pt minus 1pt}{2pt}
+\titlespacing*{\subsubsection}{0pt}{6pt}{1pt}
+\pagestyle{fancy}\fancyhf{}
+\renewcommand{\headrulewidth}{.35pt}
+\fancyhead[L]{\sffamily\footnotesize\color{muted}Selective verification after reannotation}
+\fancyhead[R]{\sffamily\footnotesize\color{muted}\running}
+\fancyfoot[C]{\sffamily\small\thepage}
+\newcommand{\mainhead}[1]{\Needspace{6\baselineskip}\phantomsection\section*{#1}\addcontentsline{toc}{section}{#1}}
+\newcommand{\subhead}[1]{\Needspace{4\baselineskip}\phantomsection\subsection*{#1}\addcontentsline{toc}{subsection}{#1}}
+\newcommand{\mhead}[1]{\Needspace{3\baselineskip}\subsubsection*{#1}}
+\newcommand{\fig}[3]{\displayfigure{#1}{#2}{#3}{fig#1}}
+\newcommand{\displayfigure}[4]{\begin{minipage}{\linewidth}\centering\includegraphics[width=\linewidth]{figures/#4.pdf}\par\vspace{2pt}\raggedright\fontsize{9.5}{11.4}\selectfont\textbf{Fig. #1 \textbar\ #2.} #3\end{minipage}\par}
+\newcommand{\tcap}[2]{\par{\small\textbf{Table #1 \textbar\ #2}}\par\nobreak}
+\newcommand{\tpara}[1]{\par{\fontsize{9.4}{11.4}\selectfont #1\par}}
+\newcommand{\gene}[1]{\textit{#1}}
+\newcommand{\half}{0.5}
+\newcommand{\logtwo}{log\textsubscript{2}}
+\newcommand{\Acc}[1]{\href{https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=#1}{#1}}
+\newcommand{\Src}[1]{\href{https://www.ncbi.nlm.nih.gov/sra/?term=#1}{#1}}
+\newcommand{\tabfile}[1]{{\sffamily\small\detokenize{#1}}}
+\newcommand{\smallbib}{\renewcommand{\refname}{References}\phantomsection\addcontentsline{toc}{section}{References}\begingroup\fontsize{10.1}{12.7}\selectfont\setlength{\parskip}{0pt}}
+\newcommand{\closebib}{\endgroup}
+
