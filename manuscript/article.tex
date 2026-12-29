@@ -111,7 +111,10 @@ We stored coverage either as sums in consecutive 16- or 1,024-base tiles, as sum
 Each long-update trial started in a fresh process with the old values, track paths and annotation inputs. We shuffled the order of trials and reversed it for paired runs, using a separate order for the later batching test. Measurements used local storage on a Windows machine with an AMD Ryzen 9 7950X3D, without clearing caches or excluding concurrent jobs. Peak process working sets were about 978 MB including geometry. As we measured construction only once per format and panel, cost comparisons are descriptive.
 
 \subhead{Data and code availability}
-The study accessions above identify the source data. The accompanying code, run lists, file checks, decision sets and timing tables document the implementation. Source coverage and executable indexes are separate from the manuscript files.
+The study accessions above identify the source data. The figure tables include decision counts, retrieval totals and timings. A Python script checks the reversal and request totals. The release excludes coverage tracks and executable indexes. The full processing workflow is outside this release.
+
+\subhead{AI assistance}
+OpenAI Codex assisted with study design, literature review, programming, data analysis, figure preparation, interpretation and manuscript drafting and revision.
 \clearpage
 \smallbib\input{references}\closebib
 \end{document}
